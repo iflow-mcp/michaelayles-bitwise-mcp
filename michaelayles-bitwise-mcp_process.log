@@ -1,0 +1,11 @@
+[2025-01-04] [START] 开始处理项目: michaelayles-bitwise-mcp
+[2025-01-04] [INFO] 项目类型: Python (Poetry)
+[2025-01-04] [INFO] 启动命令: mcp-embedded-docs serve
+[2025-01-04] [SUCCESS] pyproject.toml修改完成: name = "iflow-mcp_michaelayles-mcp-embedded-docs"
+[2025-01-04] [SUCCESS] 构建完成
+[2025-01-04] [SUCCESS] 本地测试通过，发现5个工具:
+  - search_docs
+  - find_register
+  - list_docs
+  - ingest_docs
+  - remove_docs

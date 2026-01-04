@@ -1,5 +1,5 @@
 [tool.poetry]
-name = "mcp-embedded-docs"
+name = "iflow-mcp_michaelayles-mcp-embedded-docs"
 version = "0.1.0"
 description = "MCP server for embedded systems documentation"
 authors = ["Your Name <you@example.com>"]
